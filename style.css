@@ -1,14 +1,28 @@
-h1 {
-    color:rgb(218, 84, 106);
-}
-p {
-    color :salmon;
-}
-button {
-    color: blue;
-     background-color:yellow;
-}
 body{
-    background-color:aqua;
-
+    text-align:center
+}
+div{
+    height:100px;
+    width:100px;
+    display: inline-block;
+    border: 2px solid black;
+}
+#container{
+    width:800px;
+    height:200px;
+}
+#box1{
+    background-color: aqua;
+}
+#box2{
+    background-color: lightcoral;
+}
+#box3{
+    background-color: lightgreen;
+}
+#box4{
+    background-color: lightyellow;
+}
+#box5{
+    background-color: lightblue;
 }
